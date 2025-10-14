@@ -1,0 +1,25 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Author {
+  id        String  @id @default(uuid())
+  name      String  @unique
+  birthYear Int?
+  books     Book[]
+}
+
+model Book {
+  id        String  @id @default(uuid())
+  title     String
+  year      Int
+  authorId  String
+  author    Author  @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
