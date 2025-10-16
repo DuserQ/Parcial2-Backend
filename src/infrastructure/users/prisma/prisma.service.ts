@@ -3,17 +3,18 @@ import { PrismaClient } from '@prisma/client';
 
 @Injectable()
 export class PrismaService extends PrismaClient implements OnModuleInit {
+  constructor() {
+    super();
+  }
+
   async onModuleInit() {
     await this.$connect();
   }
 
   async enableShutdownHooks(app: INestApplication) {
-    // Forzamos la sobrecarga de 'beforeExit'
-    (this.$on as (event: 'beforeExit', cb: () => Promise<void>) => void)(
-      'beforeExit',
-      async () => {
-        await app.close();
-      },
-    );
+    // Evita el typing issue de $on
+    process.on('beforeExit', async () => {
+      await app.close();
+    });
   }
 }

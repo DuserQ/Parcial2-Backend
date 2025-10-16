@@ -1,5 +1,5 @@
 import { BookRepository } from '../../domain/repositories/book.repository';
-import { PrismaService } from '../prisma/prisma.service';
+import { PrismaService } from '@infra/users/prisma/prisma.service';
 import { BookEntity } from '../../domain/entities/book.entity';
 
 export class PrismaBookRepository implements BookRepository {

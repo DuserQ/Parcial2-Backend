@@ -9,8 +9,12 @@
     "target": "es2018",
     "sourceMap": true,
     "outDir": "./dist",
-    "baseUrl": "./",
+    "baseUrl": "./src",
     "incremental": true,
-    "types": ["node"]
+    "types": ["node"],
+    "paths": {
+      "@infra/*": ["infrastructure/*"]
+    
   }
+}
 }

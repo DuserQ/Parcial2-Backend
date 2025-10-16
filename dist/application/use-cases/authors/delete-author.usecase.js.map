@@ -1,0 +1,1 @@
+{"version":3,"file":"delete-author.usecase.js","sourceRoot":"","sources":["../../../../src/application/use-cases/authors/delete-author.usecase.ts"],"names":[],"mappings":";;;AAEA,MAAa,mBAAmB;IAC9B,YAA6B,OAAyB;QAAzB,YAAO,GAAP,OAAO,CAAkB;IAAG,CAAC;IAC1D,KAAK,CAAC,OAAO,CAAC,EAAU;QACtB,OAAO,IAAI,CAAC,OAAO,CAAC,MAAM,CAAC,EAAE,CAAC,CAAC;IACjC,CAAC;CACF;AALD,kDAKC"}

@@ -1,5 +1,5 @@
 import { AuthorRepository } from '../../domain/repositories/author.repository';
-import { PrismaService } from '../prisma/prisma.service';
+import { PrismaService } from '@infra/users/prisma/prisma.service';
 import { AuthorEntity } from '../../domain/entities/author.entity';
 
 export class PrismaAuthorRepository implements AuthorRepository {

@@ -29,6 +29,7 @@ services:
       db:
         condition: service_healthy
     restart: unless-stopped
-
+    environment:
+  SWAGGER: "true" 
 volumes:
   db_data:

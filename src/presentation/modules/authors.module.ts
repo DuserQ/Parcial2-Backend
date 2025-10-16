@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
 import { AuthorsController } from '../controllers/authors.controller';
-import { PrismaService } from '../../infrastructure/prisma/prisma.service';
+import { PrismaService } from '@infra/users/prisma/prisma.service';
 import { PrismaAuthorRepository } from '../../infrastructure/repositories/prisma-author.repository';
 import { PrismaBookRepository } from '../../infrastructure/repositories/prisma-book.repository';
 import { CreateAuthorUseCase } from '../../application/use-cases/authors/create-author.usecase';
